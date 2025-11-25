@@ -1,0 +1,25 @@
+.btn-morado {
+    background-color: #800080;
+    color: white;
+    padding: 100px 180px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+
+
+.btn-verde {
+    background-color: #9ACD32;
+    color: white;
+    padding: 100px 180px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+.container {
+    text-align: center;
+    margin-top: 50px;
+    width: 100%;
+}
